@@ -1,0 +1,21 @@
+{
+  "name": "Level Up",
+  "short_name": "Level Up",
+  "description": "Oren's game-style daily planner",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2a3a",
+  "theme_color": "#0b2a3a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Capture a thought", "short_name": "Capture", "url": "./#dictate", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Focus sprint", "short_name": "Sprint", "url": "./#focus", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Today", "short_name": "Today", "url": "./#today", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}
